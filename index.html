@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RICCHARY Sistema de Gestión Comercial — Cotiza en segundos, cobra sin perseguir</title>
-<meta name="description" content="RICCHARY, sistema de gestión comercial para negocios que cotizan, entregan y cobran: cotiza, agenda entregas, haz seguimiento, controla cobros y factura al SRI. Gratis en Google Play.">
+<title>RICCHARY Sistema de Gestión Comercial: cotiza y cobra</title>
+<meta name="description" content="App para negocios que cotizan, entregan y cobran: proformas por WhatsApp, seguimiento, cobros y factura al SRI. En Android y PC. Gratis hasta 10 cotizaciones.">
 <meta property="og:title" content="RICCHARY Sistema de Gestión Comercial">
 <meta property="og:description" content="Cotiza en segundos. Cobra sin perseguir. Descarga gratis en Google Play.">
 <meta property="og:type" content="website">
@@ -24,7 +24,14 @@
 <link rel="canonical" href="https://richardpeluche.github.io/">
 <meta name="google-site-verification" content="mNhuzMlnPjqFIPwUAcPgvTBJrWbzf47btpVj5F4zoLk">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RICCHARY Sistema de Gestión Comercial","operatingSystem":"Android, Web","applicationCategory":"BusinessApplication","description":"Sistema de gestión comercial para negocios que cotizan, entregan y cobran: cotizaciones, agenda de entregas, seguimiento, cobros y facturación electrónica al SRI.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://play.google.com/store/apps/details?id=com.ricchary.cotizaciones","author":{"@type":"Organization","name":"RICCHARY","url":"https://richardpeluche.github.io/","sameAs":["https://www.instagram.com/ricchary/","https://www.tiktok.com/@ricchary"],"address":{"@type":"PostalAddress","addressLocality":"Quito","addressCountry":"EC"}}}
+{
+ "@context":"https://schema.org",
+ "@graph":[
+  {"@type":"Organization","@id":"https://richardpeluche.github.io/#organization","name":"RICCHARY Publicidad Textil","alternateName":"RICCHARY","url":"https://richardpeluche.github.io/ricchary/catalogo/","logo":"https://richardpeluche.github.io/img-logo-empresa.webp","foundingDate":"2013","description":"Bordado y publicidad textil en Quito desde 2013. Creadores de la app RICCHARY Sistema de Gestión Comercial.","email":"riccharyinfo@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Quito","addressCountry":"EC"},"areaServed":{"@type":"Country","name":"Ecuador"},"contactPoint":{"@type":"ContactPoint","contactType":"customer support","url":"https://wa.me/593988928651","email":"riccharyinfo@gmail.com","availableLanguage":"es"},"sameAs":["https://www.instagram.com/ricchary/","https://www.tiktok.com/@ricchary"]},
+  {"@type":"WebSite","@id":"https://richardpeluche.github.io/#website","url":"https://richardpeluche.github.io/","name":"RICCHARY","inLanguage":"es-EC","publisher":{"@id":"https://richardpeluche.github.io/#organization"}},
+  {"@type":"SoftwareApplication","@id":"https://richardpeluche.github.io/#app","name":"RICCHARY Sistema de Gestión Comercial","url":"https://richardpeluche.github.io/","operatingSystem":"Android, Web","applicationCategory":"BusinessApplication","inLanguage":"es","image":"https://richardpeluche.github.io/og-image.jpg?v=2","description":"App para negocios que cotizan, entregan y cobran: cotizaciones, agenda de entregas, seguimiento, cobros y facturación electrónica al SRI. Funciona en Android y en el navegador de PC; con el plan Pro el historial se sincroniza entre ambos.","installUrl":"https://play.google.com/store/apps/details?id=com.ricchary.cotizaciones","downloadUrl":"https://play.google.com/store/apps/details?id=com.ricchary.cotizaciones","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Gratis hasta 10 cotizaciones"},"author":{"@id":"https://richardpeluche.github.io/#organization"},"publisher":{"@id":"https://richardpeluche.github.io/#organization"}}
+ ]
+}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -226,6 +233,13 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 .play-ic{width:22px;height:22px;flex:none}
 @media (max-width:820px){.nav-links{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Barra fija de descarga en celular */
+.dl-bar{display:none}
+@media (max-width:820px){
+  .dl-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(12,12,12,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,.08)}
+  .dl-bar .btn{width:100%;justify-content:center}
+  body{padding-bottom:72px}
+}
 </style>
 </head>
 <body>
@@ -262,7 +276,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
     <div class="cat-aviso"><span>¿Buscas nuestro catálogo de productos?</span><a href="https://richardpeluche.github.io/ricchary/catalogo/" rel="noopener">Dale clic aquí</a></div>
     <p class="slogan">De un emprendedor que sabe lo que necesitas</p>
     <h1 class="h-xl">Cotiza en segundos.<br>Cobra sin perseguir.</h1>
-    <p class="lead">RICCHARY es el sistema de gestión comercial para negocios que cotizan, entregan y cobran. Cotiza, agenda entregas, haz seguimiento, controla tus cobros y factura al SRI, todo desde tu celular.</p>
+    <p class="lead">RICCHARY Sistema de Gestión Comercial es la app para negocios que cotizan, entregan y cobran. Cotiza, agenda entregas, haz seguimiento, controla tus cobros y factura al SRI, todo desde tu celular.</p>
     <div class="cta-row">
       <a class="btn btn-primary js-play" data-pos="hero" href="#descargar">
         <svg class="play-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M4 2.6v18.8c0 .6.7 1 1.2.7L21 12.9c.5-.3.5-1.1 0-1.4L5.2 1.9C4.7 1.6 4 2 4 2.6z"/></svg>
@@ -412,7 +426,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
       </div>
       <div class="card c3">
         <h3>En tu celular y en tu PC.</h3>
-        <p>Inicia sesión con Google y tu historial te sigue a todos lados.</p>
+        <p>Funciona en Android y en el navegador de tu PC. Con el plan Pro, tu historial se sincroniza entre ambos.</p>
         <span class="chip">Android</span><span class="chip">Navegador en PC</span>
       </div>
     </div>
@@ -458,7 +472,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
       <details><summary>¿Es gratis?</summary><p>Sí. Descargas la app gratis y haces hasta 10 cotizaciones sin pagar. Si necesitas más, activas Pro.</p></details>
       <details><summary>¿Para qué tipo de negocio sirve?</summary><p>Para cualquier negocio que cotiza, entrega y cobra: confección, imprentas, rótulos, servicios técnicos, remodelaciones, eventos y más.</p></details>
       <details><summary>¿Necesito factura electrónica para usarla?</summary><p>No. Cotizas, haces seguimiento y controlas cobros sin facturar. La facturación al SRI es opcional y requiere una cuenta en Datil.</p></details>
-      <details><summary>¿La uso en el celular y en la computadora?</summary><p>Sí. Con el plan Pro inicias sesión con tu cuenta de Google y ves el mismo historial en los dos.</p></details>
+      <details><summary>¿La uso en el celular y en la computadora?</summary><p>Sí. Funciona en Android y en el navegador de tu PC. Con el plan Pro, tu historial se sincroniza entre ambos.</p></details>
       <details><summary>¿Cómo activo Pro?</summary><p>Escríbenos por WhatsApp. Te indicamos el pago por transferencia y te enviamos tu código de activación.</p></details>
       <details><summary>¿Qué pasa con mis datos?</summary><p>Son tuyos. Puedes pedir que los eliminemos cuando quieras. Lee la <a href="privacidad.html" style="color:var(--brand)">política de privacidad</a>.</p></details>
     </div>
@@ -487,8 +501,8 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
     <p class="lead">Desde 2013 producimos bordado y publicidad textil en Quito. Creamos esta app para resolver lo que vivíamos todos los días, y hoy también creamos apps para otros negocios.</p>
     <div class="duo">
       <div class="side">
-        <div class="side-head"><img class="maker-logo" src="img-logo-empresa.webp" alt="RICCHARY empresa publicitaria" loading="lazy" width="1000" height="281"></div>
-        <h3>Publicidad textil</h3>
+        <div class="side-head"><img class="maker-logo" src="img-logo-empresa.webp" alt="Logo de RICCHARY Publicidad Textil" loading="lazy" width="1000" height="281"></div>
+        <h3>RICCHARY Publicidad Textil</h3>
         <p class="sub">Bordado, estampado y prendas personalizadas para tu marca.</p>
         <div class="prods">
           <a class="prod" href="https://richardpeluche.github.io/ricchary/catalogo/" rel="noopener"><img src="img-prod-gorra-premium.webp" alt="Gorra premium bordada" loading="lazy" width="600" height="600"><span>Gorra premium</span></a>
@@ -503,9 +517,9 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
         <h3>Creamos la app que tu negocio necesita</h3>
         <p class="sub">Desarrollo a medida y automatización aplicada a tu empresa.</p>
         <div class="apps">
-          <a class="app" href="#top"><img src="img-app-ricchary.webp" alt="" width="160" height="160" loading="lazy"><div><b>RICCHARY Gestión Comercial</b><span>Cotiza, cobra y factura al SRI.</span></div></a>
-          <a class="app" href="https://richardpeluche.github.io/fichas/" rel="noopener"><img src="img-app-fichas.webp" alt="" width="160" height="160" loading="lazy"><div><b>Fichas de Producción</b><span>Fichas técnicas y guías para el taller.</span></div></a>
-          <a class="app" href="https://richardpeluche.github.io/kulqui-plus/" rel="noopener"><img src="img-app-kulqui.webp" alt="" width="160" height="160" loading="lazy"><div><b>Kulqui+</b><span>Préstamos, reuniones y reportes de cajas comunales.</span></div></a>
+          <a class="app" href="#top"><img src="img-app-ricchary.webp" alt="Ícono de la app RICCHARY Sistema de Gestión Comercial" width="160" height="160" loading="lazy"><div><b>RICCHARY Sistema de Gestión Comercial</b><span>Cotiza, cobra y factura al SRI.</span></div></a>
+          <a class="app" href="https://richardpeluche.github.io/fichas/" rel="noopener"><img src="img-app-fichas.webp" alt="Ícono de la app Fichas de Producción" width="160" height="160" loading="lazy"><div><b>Fichas de Producción</b><span>Fichas técnicas y guías para el taller.</span></div></a>
+          <a class="app" href="https://richardpeluche.github.io/kulqui-plus/" rel="noopener"><img src="img-app-kulqui.webp" alt="Ícono de la app Kulqui+" width="160" height="160" loading="lazy"><div><b>Kulqui+</b><span>Préstamos, reuniones y reportes de cajas comunales.</span></div></a>
         </div>
         <div class="btn-wrap"><a class="btn btn-primary js-wa" data-pos="apps" href="https://wa.me/593988928651?text=Hola%2C%20quiero%20una%20app%20para%20mi%20negocio" rel="noopener">Cuéntanos tu idea</a></div>
       </div>
@@ -517,10 +531,17 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 
 <footer>
   <div class="wrap">
-    <span>&copy; RICCHARY. Quito, Ecuador.</span>
+    <span>&copy; RICCHARY Publicidad Textil. Quito, Ecuador.</span>
     <span><a href="https://www.instagram.com/ricchary/" rel="noopener" target="_blank">Instagram</a> &nbsp;·&nbsp; <a href="https://www.tiktok.com/@ricchary" rel="noopener" target="_blank">TikTok</a> &nbsp;·&nbsp;<a href="privacidad.html">Privacidad</a> &nbsp;·&nbsp;<a href="privacidad.html#eliminar-datos">Eliminar mis datos</a> &nbsp;·&nbsp; <a class="js-wa" data-pos="footer" href="https://wa.me/593988928651" rel="noopener">WhatsApp +593 98 892 8651</a></span>
   </div>
 </footer>
+
+<div class="dl-bar">
+  <a class="btn btn-primary js-play" data-pos="barra-movil" href="#descargar">
+    <svg class="play-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M4 2.6v18.8c0 .6.7 1 1.2.7L21 12.9c.5-.3.5-1.1 0-1.4L5.2 1.9C4.7 1.6 4 2 4 2.6z"/></svg>
+    Descargar gratis en Google Play
+  </a>
+</div>
 
 <script>
 /* ===== CONFIGURACION ===== */
