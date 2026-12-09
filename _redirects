@@ -4,3 +4,4 @@
 /ricchary-v2/*    https://ricchary-v2.netlify.app/:splat        200!
 /ricchary/*       https://ricchary-catalogo.netlify.app/:splat  200!
 /fichas/*         https://ricchary-fichas.netlify.app/:splat    200!
+/kulqui-plus/*    https://ricchary-kulqui.netlify.app/:splat    200!

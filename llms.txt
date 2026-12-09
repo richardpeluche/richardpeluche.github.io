@@ -4,14 +4,14 @@
 
 ## RICCHARY Sistema de Gestión Comercial (app)
 Cotizaciones, proformas por WhatsApp y PDF, agenda de entregas, seguimiento, control de cobros y facturación electrónica al SRI (opcional, requiere cuenta en Datil). Funciona en Android y en el navegador de tu PC. Con el plan Pro, tu historial se sincroniza entre ambos. Gratis hasta 10 cotizaciones.
-- [Página de la app](https://richardpeluche.github.io/): funciones, planes Gratis y Pro, preguntas frecuentes
+- [Página de la app](https://ricchary.netlify.app/): funciones, planes Gratis y Pro, preguntas frecuentes
 - [Descargar en Google Play](https://play.google.com/store/apps/details?id=com.ricchary.cotizaciones)
 
 ## RICCHARY Publicidad Textil (taller)
 Gorras, polos, camisetas, chaquetas promo, chalecos, chompas y sportbags personalizados para empresas e instituciones. Bordado, DTF, sublimación y vinil. Precio por cantidad y cotización por WhatsApp. Retiro en taller (Quito) o envío a todo Ecuador.
-- [Catálogo](https://richardpeluche.github.io/ricchary/catalogo/): productos y precios por cantidad
-- [Catálogo de gorras](https://richardpeluche.github.io/ricchary/gorras/)
-- [Chaquetas promo bachillerato o universitarias](https://richardpeluche.github.io/ricchary/info/)
+- [Catálogo](https://ricchary.netlify.app/ricchary/catalogo/): productos y precios por cantidad
+- [Catálogo de gorras](https://ricchary.netlify.app/ricchary/gorras/)
+- [Chaquetas promo bachillerato o universitarias](https://ricchary.netlify.app/ricchary/info/)
 
 ## Contacto
 - Teléfono y WhatsApp: +593 98 892 8651 (https://wa.me/593988928651)
