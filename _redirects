@@ -1,7 +1,19 @@
-# Netlify: un solo dominio con las mismas rutas que tenía GitHub Pages.
+# ricchary.com · Netlify
 # Cada app vive en su propio sitio de Netlify (se publica sola con cada push a su repo)
-# y aquí se sirve bajo su carpeta de siempre.
-/ricchary-v2/*    https://ricchary-v2.netlify.app/:splat        200!
-/ricchary/*       https://ricchary-catalogo.netlify.app/:splat  200!
-/fichas/*         https://ricchary-fichas.netlify.app/:splat    200!
-/kulqui-plus/*    https://ricchary-kulqui.netlify.app/:splat    200!
+# y aquí se sirve bajo una dirección corta.
+
+# Direcciones viejas → nuevas (links ya compartidos)
+/ricchary-v2/*        /app/:splat        301!
+/ricchary/catalogo/*  /catalogo/:splat   301!
+/ricchary/gorras/*    /gorras/:splat     301!
+/ricchary/info/*      /info/:splat       301!
+/kulqui-plus/*        /kulqui/:splat     301!
+
+# Apps
+/app/*        https://ricchary-v2.netlify.app/:splat                 200!
+/catalogo/*   https://ricchary-catalogo.netlify.app/catalogo/:splat  200!
+/gorras/*     https://ricchary-catalogo.netlify.app/gorras/:splat    200!
+/info/*       https://ricchary-catalogo.netlify.app/info/:splat      200!
+/fichas/*     https://ricchary-fichas.netlify.app/:splat             200!
+/kulqui/*     https://ricchary-kulqui.netlify.app/:splat             200!
+/ricchary/*   https://ricchary-catalogo.netlify.app/:splat           200!

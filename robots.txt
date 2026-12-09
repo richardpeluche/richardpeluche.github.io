@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ricchary.netlify.app/sitemap.xml
+Sitemap: https://ricchary.com/sitemap.xml

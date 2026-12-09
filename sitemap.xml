@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ricchary.netlify.app/</loc></url>
-  <url><loc>https://ricchary.netlify.app/ricchary/catalogo/</loc></url>
-  <url><loc>https://ricchary.netlify.app/ricchary/gorras/</loc></url>
-  <url><loc>https://ricchary.netlify.app/ricchary/info/</loc></url>
-  <url><loc>https://ricchary.netlify.app/fichas/</loc></url>
-  <url><loc>https://ricchary.netlify.app/kulqui-plus/</loc></url>
-  <url><loc>https://ricchary.netlify.app/privacidad.html</loc></url>
-  <url><loc>https://ricchary.netlify.app/ricchary/privacidad.html</loc></url>
+  <url><loc>https://ricchary.com/</loc></url>
+  <url><loc>https://ricchary.com/catalogo/</loc></url>
+  <url><loc>https://ricchary.com/gorras/</loc></url>
+  <url><loc>https://ricchary.com/info/</loc></url>
+  <url><loc>https://ricchary.com/fichas/</loc></url>
+  <url><loc>https://ricchary.com/kulqui/</loc></url>
+  <url><loc>https://ricchary.com/privacidad.html</loc></url>
+  <url><loc>https://ricchary.com/ricchary/privacidad.html</loc></url>
 </urlset>
