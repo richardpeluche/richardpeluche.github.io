@@ -1,0 +1,9 @@
+# Netlify: un solo dominio con las mismas rutas que tenía GitHub Pages.
+# Cada app vive en su propio sitio de Netlify (se publica sola con cada push a su repo)
+# y aquí se sirve bajo su carpeta de siempre.
+/ricchary-v2      /ricchary-v2/   301
+/ricchary-v2/*    https://ricchary-v2.netlify.app/:splat        200!
+/ricchary         /ricchary/      301
+/ricchary/*       https://ricchary-catalogo.netlify.app/:splat  200!
+/fichas           /fichas/        301
+/fichas/*         https://ricchary-fichas.netlify.app/:splat    200!
