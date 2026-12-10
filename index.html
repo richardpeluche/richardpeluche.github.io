@@ -263,8 +263,14 @@ section{position:relative}
 .digi-ic .gear{transform-origin:40px 44px;animation:gira 9s linear infinite}
 @keyframes gira{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.digi-ic .gear{animation:none}}
-.digi-sec{padding:28px 20px 36px;background:#fff}
-.digi-sec .side.digi{max-width:1040px;margin:0 auto}
+.digi-sec{padding:44px 20px 52px;background:linear-gradient(180deg,rgba(8,14,30,.62),rgba(10,25,60,.84)),url(img-digi-bg.webp) center/cover no-repeat;color:#fff}
+.digi-sec .side.digi{max-width:1040px;margin:0 auto;background:transparent;padding:0}
+.digi-sec .side.digi h3{color:#fff;font-size:clamp(26px,3.4vw,36px)}
+.digi-sec .side.digi .sub{color:rgba(255,255,255,.82)}
+.digi-sec .side.digi .mini-t{color:rgba(255,255,255,.75)}
+.digi-sec .serv,.digi-sec .apps.mini .app{background:rgba(255,255,255,.94);color:var(--ink)}
+.digi-sec .digi-ic rect:first-child{fill:#1565C0}
+.digi-sec .btn{background:#FFC93C;color:#1a1a1a}
 @media (min-width:900px){.side.digi .servs{grid-template-columns:repeat(4,1fr)}.side.digi .apps.mini{grid-template-columns:repeat(5,1fr)}}
 .duo.solo{grid-template-columns:1fr;max-width:560px}
 .servs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
