@@ -124,13 +124,13 @@ footer a{color:#fff}
       <span class="ribbon">DESCARGA INMEDIATA</span>
       <div class="now"><small>$</small>14.99</div>
       <div class="note">Pago único · 5 GB · Diseños de bordado</div>
-      <a class="btn btn-card" id="btnCard" href="#" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></svg>
-        Pagar con tarjeta
-      </a>
+      <button class="btn btn-card" id="btnTr" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg>
+        Pagar por transferencia o DeUna
+      </button>
+      <div class="hint">Te atendemos por WhatsApp y recibes tu código de descarga</div>
+      <a class="btn btn-tr" id="btnCard" href="#" rel="noopener">Pagar con PayPal</a>
       <div class="hint">Automático: recibes el link de descarga al instante</div>
-      <button class="btn btn-tr" id="btnTr" type="button">Pagar por transferencia</button>
-      <div class="hint">Te atendemos por WhatsApp</div>
       <div class="secure"><span>Pago seguro</span></div>
     </div>
   </div>
@@ -171,8 +171,8 @@ footer a{color:#fff}
   <div class="wrap">
     <h2 class="h2">Cómo lo recibes</h2>
     <div class="steps">
-      <div class="step"><i>1</i><b>Pagas</b><p>Con tarjeta de crédito o débito, o por transferencia bancaria.</p></div>
-      <div class="step"><i>2</i><b>Recibes el link</b><p>Con tarjeta es automático: el link te llega al instante. Con transferencia, te lo enviamos por WhatsApp apenas confirmamos el pago.</p></div>
+      <div class="step"><i>1</i><b>Pagas</b><p>Por transferencia, DeUna o PayPal.</p></div>
+      <div class="step"><i>2</i><b>Recibes el link</b><p>Con PayPal es automático. Con transferencia o DeUna, te enviamos por WhatsApp tu código personal de descarga.</p></div>
       <div class="step"><i>3</i><b>Descargas y bordas</b><p>Descomprimes las carpetas y abres el diseño en tu programa o en tu máquina.</p></div>
     </div>
   </div>
@@ -214,11 +214,11 @@ footer a{color:#fff}
 <div class="modal" id="modalTr" role="dialog" aria-modal="true" aria-labelledby="trT">
   <div class="box">
     <button class="x" type="button" aria-label="Cerrar" id="trX">×</button>
-    <h3 id="trT">Pago por transferencia</h3>
+    <h3 id="trT">Pago por transferencia o DeUna</h3>
     <ol>
-      <li>Escríbenos por WhatsApp y te enviamos los datos bancarios.</li>
-      <li>Transfiere <b>$14.99</b> y mándanos la foto del comprobante con tu correo.</li>
-      <li>Apenas confirmamos el pago, te enviamos el link de descarga por WhatsApp.</li>
+      <li>Escríbenos por WhatsApp y te enviamos los datos para pagar.</li>
+      <li>Paga <b>$14.99</b> por transferencia o DeUna y mándanos el comprobante.</li>
+      <li>Te enviamos un código personal: lo ingresas en la página de descarga y bajas el pack al instante.</li>
     </ol>
     <a class="btn btn-wa" id="btnWa" href="#" rel="noopener">Escribir por WhatsApp</a>
   </div>
@@ -230,8 +230,8 @@ var PAYHIP_URL = '';
 var WA = 'https://wa.me/593988928651?text=';
 (function(){
   var card=document.getElementById('btnCard'), m=document.getElementById('modalTr');
-  var msgTr=encodeURIComponent('Hola, quiero comprar el pack de diseños de bordado ($14.99) por transferencia. ¿Me envías los datos bancarios?');
-  var msgCard=encodeURIComponent('Hola, quiero comprar el pack de diseños de bordado ($14.99) con tarjeta.');
+  var msgTr=encodeURIComponent('Hola, quiero comprar el pack de diseños de bordado ($14.99) por transferencia o DeUna. ¿Me envías los datos para pagar?');
+  var msgCard=encodeURIComponent('Hola, quiero comprar el pack de diseños de bordado ($14.99) con PayPal.');
   if(PAYHIP_URL){card.href=PAYHIP_URL;card.target='_blank';}
   else{card.href=WA+msgCard;card.target='_blank';}
   document.getElementById('btnWa').href=WA+msgTr;
