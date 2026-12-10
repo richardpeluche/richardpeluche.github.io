@@ -3,7 +3,7 @@
 > RICCHARY agrupa dos líneas de un mismo negocio de Quito, Ecuador: RICCHARY Publicidad Textil (taller de bordado y publicidad textil desde 2013) y RICCHARY Sistema de Gestión Comercial (app para negocios que cotizan, entregan y cobran).
 
 ## RICCHARY Sistema de Gestión Comercial (app)
-Cotizaciones, proformas por WhatsApp y PDF, agenda de entregas, seguimiento, control de cobros y facturación electrónica al SRI (opcional, requiere cuenta en Datil). Funciona en Android y en el navegador de tu PC. Con el plan Pro, tu historial se sincroniza entre ambos. Gratis hasta 10 cotizaciones.
+Cotizaciones, proformas por WhatsApp y PDF, agenda de entregas, seguimiento, control de cobros y facturación electrónica al SRI (plan Pro Facturación, requiere cuenta en Datil). Funciona en Android, en el navegador de tu PC y en Windows (Pro). Gratis: cotizaciones ilimitadas en tu dispositivo y catálogo de 5 productos. Pro Cotizar 39 USD al año: nube entre celular y PC, repetir pedido, catálogo sin límite, costo, margen y stock. Pro Facturación 49 USD al año: todo lo anterior más factura electrónica SRI. Prueba de 7 días de Pro al iniciar sesión con Google.
 - [Página de la app](https://ricchary.com/): funciones, planes Gratis y Pro, preguntas frecuentes
 - [Descargar en Google Play](https://play.google.com/store/apps/details?id=com.ricchary.cotizaciones)
 
