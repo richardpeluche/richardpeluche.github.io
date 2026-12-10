@@ -43,7 +43,8 @@ a{color:inherit}
 .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:0;cursor:pointer;font-family:inherit;font-weight:800;font-size:18px;padding:17px 18px;border-radius:16px;text-decoration:none;transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(-2px)}
 .btn-card{background:var(--mag);color:#fff;box-shadow:0 10px 24px rgba(232,23,122,.35)}
-.btn-tr{background:#fff;color:var(--ink);border:2px solid var(--ink);margin-top:10px;font-size:16px;padding:14px}
+.hint{font-size:13px;color:var(--ink2);font-weight:600;margin-top:6px}
+.btn-tr{background:#fff;color:var(--ink);border:2px solid var(--ink);margin-top:12px;font-size:16px;padding:14px}
 .btn svg{width:22px;height:22px;flex:none}
 .secure{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:12.5px;color:var(--ink2);font-weight:600}
 .ribbon{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--tq);color:#fff;font-weight:900;font-size:12px;letter-spacing:.08em;padding:6px 14px;border-radius:980px;white-space:nowrap}
@@ -127,8 +128,10 @@ footer a{color:#fff}
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></svg>
         Pagar con tarjeta
       </a>
+      <div class="hint">Automático: recibes el link de descarga al instante</div>
       <button class="btn btn-tr" id="btnTr" type="button">Pagar por transferencia</button>
-      <div class="secure"><span>Pago seguro</span><span>·</span><span>Link de descarga a tu correo</span></div>
+      <div class="hint">Te atendemos por WhatsApp</div>
+      <div class="secure"><span>Pago seguro</span></div>
     </div>
   </div>
 </section>
@@ -169,7 +172,7 @@ footer a{color:#fff}
     <h2 class="h2">Cómo lo recibes</h2>
     <div class="steps">
       <div class="step"><i>1</i><b>Pagas</b><p>Con tarjeta de crédito o débito, o por transferencia bancaria.</p></div>
-      <div class="step"><i>2</i><b>Recibes el link</b><p>Con tarjeta te llega al instante a tu correo. Con transferencia, apenas confirmamos el pago.</p></div>
+      <div class="step"><i>2</i><b>Recibes el link</b><p>Con tarjeta es automático: el link te llega al instante. Con transferencia, te lo enviamos por WhatsApp apenas confirmamos el pago.</p></div>
       <div class="step"><i>3</i><b>Descargas y bordas</b><p>Descomprimes las carpetas y abres el diseño en tu programa o en tu máquina.</p></div>
     </div>
   </div>
@@ -215,7 +218,7 @@ footer a{color:#fff}
     <ol>
       <li>Escríbenos por WhatsApp y te enviamos los datos bancarios.</li>
       <li>Transfiere <b>$14.99</b> y mándanos la foto del comprobante con tu correo.</li>
-      <li>Apenas confirmamos el pago, te llega el link de descarga a tu correo.</li>
+      <li>Apenas confirmamos el pago, te enviamos el link de descarga por WhatsApp.</li>
     </ol>
     <a class="btn btn-wa" id="btnWa" href="#" rel="noopener">Escribir por WhatsApp</a>
   </div>
