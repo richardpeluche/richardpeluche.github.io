@@ -99,6 +99,19 @@ a{color:inherit}
 .quien .fotos img{width:100%;height:100%;object-fit:contain;display:block}
 .btn-cat{display:inline-flex;margin-top:22px;width:auto;padding:13px 22px;font-size:16px;background:var(--navy);color:#fff}
 @media(max-width:760px){.quien{grid-template-columns:1fr}}
+.kit{background:linear-gradient(120deg,#00A896,#2BD4BD);color:#fff;padding:44px 0}
+.kit .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.kit h2{font-size:clamp(28px,4vw,40px);font-weight:900;letter-spacing:-.02em;line-height:1.05}
+.kit p{margin-top:10px;font-size:17px;opacity:.95}
+.kit ul{margin:16px 0 0 0;list-style:none;display:grid;gap:8px}
+.kit li{font-size:16px;font-weight:600;padding-left:28px;position:relative}
+.kit li:before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='%2300A896' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.kit .box{background:#fff;color:var(--ink);border-radius:22px;padding:24px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.18)}
+.kit .box b{display:block;font-size:30px;font-weight:900;color:var(--tq)}
+.kit .box span{display:block;font-size:14px;color:var(--ink2);margin:4px 0 16px}
+.kit .box .btn{background:var(--navy);color:#fff}
+.kit .box small{display:block;margin-top:10px;font-size:12.5px;color:var(--ink2)}
+@media(max-width:760px){.kit .wrap{grid-template-columns:1fr}}
 .final{background:linear-gradient(120deg,var(--mag),#ff5fa2);color:#fff;text-align:center;padding:56px 0}
 .final .h2{color:#fff}
 .final .btn{max-width:360px;margin:24px auto 0;background:#fff;color:var(--mag)}
@@ -148,6 +161,26 @@ footer a{color:#fff}
   </div>
 </section>
 <div class="stripe"></div>
+
+<section class="kit" id="prueba">
+  <div class="wrap">
+    <div>
+      <h2>Pruébalo gratis antes de comprar</h2>
+      <p>Descarga el kit de prueba y comprueba la calidad en tu propia máquina.</p>
+      <ul>
+        <li>Una carpeta con diseños reales del pack</li>
+        <li>Visor RICCHARY: mira tus diseños en miniatura y búscalos por nombre</li>
+        <li>5 minutos de Visor Pro: filtra, convierte al formato de tu máquina y pásalo a tu USB</li>
+      </ul>
+    </div>
+    <div class="box">
+      <b>GRATIS</b>
+      <span>Kit de prueba · Windows 10 / 11</span>
+      <a class="btn" href="https://www.mediafire.com/folder/bb96q9yrrxx0z/KIT+PRUEBA" target="_blank" rel="noopener">Descargar kit de prueba</a>
+      <small>Si Windows muestra un aviso, toca "Más información" y "Ejecutar de todas formas".</small>
+    </div>
+  </div>
+</section>
 
 <section class="sec alt">
   <div class="wrap">
