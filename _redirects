@@ -6,7 +6,9 @@
 /ricchary-v2/*        /app/:splat        301!
 /ricchary/catalogo/*  /catalogo/:splat   301!
 /ricchary/gorras/*    /gorras/:splat     301!
-/ricchary/info/*      /info/:splat       301!
+/ricchary/info/*      /chaquetas/:splat  301!
+/info                 /chaquetas/        301!
+/info/*               /chaquetas/:splat  301!
 /kulqui-plus/*        /kulqui/:splat     301!
 /flash-gestion/*      /flash/:splat      301!
 
@@ -14,7 +16,7 @@
 /app/*        https://ricchary-v2.netlify.app/:splat                 200!
 /catalogo/*   https://ricchary-catalogo.netlify.app/catalogo/:splat  200!
 /gorras/*     https://ricchary-catalogo.netlify.app/gorras/:splat    200!
-/info/*       https://ricchary-catalogo.netlify.app/info/:splat      200!
+/chaquetas/*  https://ricchary-catalogo.netlify.app/info/:splat      200!
 /fichas/*     https://ricchary-fichas.netlify.app/:splat             200!
 /kulqui/*     https://ricchary-kulqui.netlify.app/:splat             200!
 /flash/*      https://ricchary-flash.netlify.app/:splat              200!
