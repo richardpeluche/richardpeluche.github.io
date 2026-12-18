@@ -134,6 +134,7 @@ a{color:inherit}
 .curso .pz small{display:block;font-size:13px;color:#e3f7f4;margin-bottom:8px}
 .curso .btn{display:block;margin-top:8px;background:var(--yel);color:var(--navy)}
 .curso .btn.b2{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.curso .cpay{display:block;font-size:12px;color:#e3f7f4;margin-top:4px}
 @media(max-width:700px){.curso{grid-template-columns:1fr}.curso ul.cols{columns:1}}
 
 .final{background:linear-gradient(120deg,var(--mag),#ff5fa2);color:#fff;text-align:center;padding:56px 0}
@@ -173,13 +174,13 @@ footer a{color:#fff}
       <span class="ribbon">DESCARGA INMEDIATA</span>
       <div class="now"><small>$</small>14.99</div>
       <div class="note">Pago único · 5 GB · Diseños de bordado</div>
-      <button class="btn btn-card" id="btnTr" type="button">
+      <a class="btn btn-card" id="btnCard" href="#" rel="noopener">Comprar ahora</a>
+      <div class="hint">Tarjeta de débito/crédito o PayPal · Descarga inmediata</div>
+      <button class="btn btn-tr" id="btnTr" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg>
         Pagar por transferencia o DeUna
       </button>
-      <div class="hint">Te atendemos por WhatsApp y recibes tu código de descarga</div>
-      <a class="btn btn-tr" id="btnCard" href="#" rel="noopener">Pagar con PayPal</a>
-      <div class="hint">Automático: recibes el link de descarga al instante</div>
+      <div class="hint"><b>Solo Ecuador</b> · Te atendemos por WhatsApp y recibes tu código de descarga</div>
       <div class="secure"><span>Pago seguro</span></div>
     </div>
   </div>
@@ -240,8 +241,8 @@ footer a{color:#fff}
   <div class="wrap">
     <h2 class="h2">Cómo lo recibes</h2>
     <div class="steps">
-      <div class="step"><i>1</i><b>Pagas</b><p>Por transferencia, DeUna o PayPal.</p></div>
-      <div class="step"><i>2</i><b>Recibes el link</b><p>Con PayPal es automático. Con transferencia o DeUna, te enviamos por WhatsApp tu código personal de descarga.</p></div>
+      <div class="step"><i>1</i><b>Pagas</b><p>Con tarjeta o PayPal, o por transferencia o DeUna (Ecuador).</p></div>
+      <div class="step"><i>2</i><b>Recibes el link</b><p>Con tarjeta o PayPal es automático. Con transferencia o DeUna, te enviamos por WhatsApp tu código personal de descarga.</p></div>
       <div class="step"><i>3</i><b>Descargas y bordas</b><p>Descomprimes las carpetas y abres el diseño en tu programa o en tu máquina.</p></div>
     </div>
   </div>
@@ -267,8 +268,10 @@ footer a{color:#fff}
         <ul><li>Video MP4 en español, en alta calidad (1080p)</li><li>Descarga inmediata después del pago</li><li>Para verlo en tu PC o celular cuando quieras</li></ul>
       </div>
       <div class="pz"><s>$19.99</s><b>$9.99</b><small>Precio de lanzamiento por tiempo limitado</small>
-        <a class="btn" href="https://wa.me/593988928651?text=Hola%2C%20quiero%20el%20Curso%20EmbroideryStudio%20e4%20%E2%80%93%20M%C3%B3dulo%201%20(%249.99).%20%C2%BFMe%20env%C3%ADas%20los%20datos%20para%20transferencia%20o%20DeUna%3F" target="_blank" rel="noopener">Transferencia o DeUna</a>
-        <a class="btn b2" href="https://payhip.com/b/vdNBD" target="_blank" rel="noopener">Pagar con PayPal</a>
+        <a class="btn" href="https://payhip.com/b/vdNBD" target="_blank" rel="noopener">Comprar ahora</a>
+        <small class="cpay">Tarjeta de débito/crédito o PayPal</small>
+        <a class="btn b2" href="https://wa.me/593988928651?text=Hola%2C%20quiero%20el%20Curso%20EmbroideryStudio%20e4%20%E2%80%93%20M%C3%B3dulo%201%20(%249.99).%20%C2%BFMe%20env%C3%ADas%20los%20datos%20para%20transferencia%20o%20DeUna%3F" target="_blank" rel="noopener">Transferencia o DeUna</a>
+        <small class="cpay">Solo Ecuador</small>
       </div>
     </div>
   </div>
