@@ -310,6 +310,16 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 }
 .btn-ghost-digi{background:transparent!important;color:#fff!important;border:2px solid rgba(255,255,255,.7)!important;padding:11px 24px;font-size:17px}
 .digi-sec .btn-wrap{display:flex;gap:10px;flex-wrap:wrap}
+/* Botón flotante de WhatsApp */
+.wa-float{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:70;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.22);transition:transform .2s ease,box-shadow .2s ease;animation:waPulse 1.6s ease-out .8s 3}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+.wa-float:hover{transform:scale(1.08);box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.wa-float:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wa-float .wa-tip{position:absolute;right:74px;top:50%;transform:translateY(-50%) translateX(6px);background:#fff;color:#111;font:600 14px/1.2 inherit;white-space:nowrap;padding:9px 13px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+@media (hover:hover){.wa-float:hover .wa-tip{opacity:1;transform:translateY(-50%) translateX(0)}}
+@keyframes waPulse{0%{box-shadow:0 6px 18px rgba(0,0,0,.22),0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 6px 18px rgba(0,0,0,.22),0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 6px 18px rgba(0,0,0,.22),0 0 0 0 rgba(37,211,102,0)}}
+@media (max-width:820px){.wa-float{width:56px;height:56px;right:16px;bottom:calc(84px + env(safe-area-inset-bottom))}.wa-float svg{width:30px;height:30px}.wa-float .wa-tip{display:none}}
+@media (prefers-reduced-motion:reduce){.wa-float{animation:none;transition:none}}
 </style>
 </head>
 <body>
@@ -661,5 +671,6 @@ function ev(name,pos){ try{ if(window.fbq) fbq('track',name,{content_name:pos});
 })();
 </script>
 <script>if(location.hash==="#app"){addEventListener("load",function(){setTimeout(function(){var e=document.getElementById("app");if(e)e.scrollIntoView();},250)})}</script>
+<a class="wa-float" href="https://wa.me/593988928651?text=Hola%20RICCHARY%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><span class="wa-tip" aria-hidden="true">¿Te ayudamos? Escríbenos</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.53 1.74 6.5L3 29l6.67-1.75A12.97 12.97 0 0 0 16.04 29C23.21 29 29.05 23.18 29.05 16S23.21 3 16.04 3zm0 23.8c-1.98 0-3.92-.53-5.61-1.54l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.76 10.76 0 0 1 5.21 16c0-5.96 4.86-10.8 10.83-10.8 5.97 0 10.82 4.84 10.82 10.8 0 5.96-4.85 10.8-10.82 10.8zm5.94-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.24-.71.08-.33-.16-1.38-.51-2.63-1.62-.97-.87-1.63-1.94-1.82-2.27-.19-.33-.02-.5.14-.66.15-.15.33-.38.49-.57.16-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.26-.63-.53-.55-.73-.56h-.62c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.14 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.34 1.38.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.14-.3-.22-.63-.38z"/></svg></a>
 </body>
 </html>
