@@ -34,6 +34,15 @@ a{color:inherit}
 .hero h1 em{display:block;font-style:italic;color:var(--yel)}
 .hero .sub{margin-top:18px;font-size:clamp(17px,2.2vw,21px);color:#d9d4f3;max-width:520px}
 .fmts{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+
+.mues .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.mues .gal a{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 8px 20px rgba(0,0,0,.08);background:#fff;transition:transform .2s}
+.mues .gal a:hover{transform:translateY(-4px)}
+.mues .gal img{display:block;width:100%;height:auto}
+.mues .mbtn{display:flex;justify-content:center;margin-top:26px}
+.mues .mbtn .btn{width:auto;background:var(--navy);color:#fff;padding:16px 26px}
+.mues .mnote{text-align:center;color:var(--ink2);font-size:14px;margin-top:10px}
+@media(max-width:700px){.mues .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.mues .gal a{flex:0 0 70%;scroll-snap-align:start}}
 .fmt-note{margin-top:12px;font-size:15px;opacity:.9;max-width:560px}
 .fmts span{border:2px solid rgba(255,255,255,.8);border-radius:980px;padding:7px 16px;font-weight:800;font-size:15px;letter-spacing:.04em}
 .price-card{background:#fff;color:var(--ink);border-radius:26px;padding:28px 26px;box-shadow:0 30px 80px rgba(0,0,0,.45);text-align:center;position:relative}
@@ -224,6 +233,21 @@ footer a{color:#fff}
       <div class="cat" style="background-color:#00A896"><b>Logotipos</b><span>Nacionales e internacionales</span></div>
       <div class="cat" style="background-color:#7B2D8B"><b>Marcas y mucho más</b><span>Organizado por carpetas</span></div>
     </div>
+  </div>
+</section>
+
+<section class="sec mues" id="muestrario">
+  <div class="wrap">
+    <h2 class="h2">Mira una muestra del pack</h2>
+    <p class="lead">Un vistazo a lo que vas a recibir: diseños reales del pack con su medida, puntadas y formato.</p>
+    <div class="gal">
+      <a href="/disenos/muestrario-ricchary.pdf" target="_blank" rel="noopener"><img src="/disenos/muestra-p1.webp" alt="Muestrario del pack de diseños de bordado RICCHARY" width="636" height="900" loading="lazy"></a>
+      <a href="/disenos/muestrario-ricchary.pdf" target="_blank" rel="noopener"><img src="/disenos/muestra-p2.webp" alt="Diseños de bordado HUS con colores del hilo" width="636" height="900" loading="lazy"></a>
+      <a href="/disenos/muestrario-ricchary.pdf" target="_blank" rel="noopener"><img src="/disenos/muestra-p12.webp" alt="Escudos y logotipos de bordado en EMB" width="636" height="900" loading="lazy"></a>
+      <a href="/disenos/muestrario-ricchary.pdf" target="_blank" rel="noopener"><img src="/disenos/muestra-p22.webp" alt="Diseños EMB editables en Wilcom" width="636" height="900" loading="lazy"></a>
+    </div>
+    <div class="mbtn"><a class="btn" href="/disenos/muestrario-ricchary.pdf" target="_blank" rel="noopener">Ver muestrario completo (PDF)</a></div>
+    <p class="mnote">27 páginas · 6,6 MB · Es solo una muestra al azar de los +78.000 diseños</p>
   </div>
 </section>
 
