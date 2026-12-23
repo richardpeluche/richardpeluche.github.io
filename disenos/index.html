@@ -198,6 +198,8 @@ background:repeating-conic-gradient(from 0deg at 80% 40%,rgba(255,255,255,.07) 0
 .cv2 .dest{color:#E8590C;margin-top:0;font-family:Poppins,sans-serif;font-style:italic;font-weight:900;font-size:21px}
 .cv2 h4{color:#C2185B}
 .cv2 ul.partes b{color:#1d1420}
+.cv2 .c-enc{display:none;font-family:Poppins,sans-serif;font-style:italic;font-weight:900;font-size:26px;line-height:1.1;color:#3A0F2E;text-align:center;margin:0 0 14px}
+.cv2 .c-img{border:4px solid #fff}
 .cv2 .c-left{display:flex;flex-direction:column;gap:10px}
 .cv2 .demo-btn{display:flex;align-items:center;justify-content:center;gap:12px;background:linear-gradient(120deg,#45F23D,#22C93C);color:#14301A;border:3px solid #fff;font-weight:900;font-size:20px;padding:16px 22px;border-radius:16px;text-decoration:none;box-shadow:0 10px 24px rgba(20,80,30,.35);animation:dpulse 2.2s ease-in-out infinite;transition:transform .15s}
 .cv2 .demo-btn b{background:#3A0F2E;color:#fff;padding:2px 9px;border-radius:8px;margin-left:2px}
@@ -207,7 +209,7 @@ background:repeating-conic-gradient(from 0deg at 80% 40%,rgba(255,255,255,.07) 0
 @media (prefers-reduced-motion:reduce){.cv2 .demo-btn{animation:none}}
 .cv2 .demo-nota{display:block;text-align:center;font-size:13.5px;color:#3A0F2E;font-weight:700;margin-top:-2px}
 .cv2 .afil{font-size:12.5px;color:#6b5560;margin-top:10px}
-@media (max-width:760px){.cv2 .demo-btn{font-size:18px}.curso.cv2{padding:16px}.cv2 .c-top{grid-template-columns:1fr;gap:14px}.cv2::before{width:340px;height:340px;right:-140px;top:60px}.cv2 .c-body{padding:16px}}
+@media (max-width:760px){.cv2 .c-enc{display:block}.cv2 .demo-btn{font-size:18px}.curso.cv2{padding:16px}.cv2 .c-top{grid-template-columns:1fr;gap:14px}.cv2::before{width:340px;height:340px;right:-140px;top:60px}.cv2 .c-body{padding:16px}}
 .curso .cpay{display:block;font-size:12px;color:#e3f7f4;margin-top:4px}
 .extras{display:grid;gap:18px}
 .combo{margin:0 auto;width:100%}
@@ -436,6 +438,7 @@ footer a{color:#fff}
     </div>
     <span id="curso-wilcom" class="anc"></span>
     <div class="curso cv2" id="curso">
+      <h2 class="c-enc">Curso Interactivo Wilcom</h2>
       <div class="c-top">
         <div class="c-left">
           <a class="demo-btn" href="/disenos/demo-curso/"><span class="pl">&#9654;</span><span>Prueba la lección 1 <b>GRATIS</b></span></a>
