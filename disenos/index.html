@@ -174,6 +174,31 @@ a{color:inherit} img{max-width:100%}
 .curso ul.partes{list-style:none;margin-left:0}.curso ul.partes li{margin-top:6px}.curso ul.partes b{color:#fff}
 .curso .nec{font-size:14px;margin-top:14px}
 #curso,.anc{scroll-margin-top:80px}
+
+/* Curso v2: estilo portada (naranja-rosa con rayos) */
+.curso.cv2{display:block;max-width:1000px;padding:28px;color:#fff;position:relative;overflow:hidden;
+background:repeating-conic-gradient(from 0deg at 80% 40%,rgba(255,255,255,.07) 0 6deg,transparent 6deg 14deg),linear-gradient(120deg,#FF7A1A 0%,#FF4F5E 55%,#F0397A 100%)}
+.cv2::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:#FBC948;right:-160px;top:-120px;opacity:.9}
+.cv2>*{position:relative}
+.cv2 .c-top{display:grid;grid-template-columns:1.15fr 1fr;gap:26px;align-items:center}
+.cv2 .c-img{width:100%;height:auto;border-radius:18px;box-shadow:0 14px 34px rgba(80,10,40,.35);display:block}
+.cv2 .tg{background:#3A0F2E;color:#fff}
+.cv2 h3{font-family:Poppins,sans-serif;font-style:italic;font-weight:900;font-size:clamp(24px,3vw,32px);line-height:1.08;margin-top:10px;color:#fff;text-shadow:0 2px 0 rgba(120,20,50,.25)}
+.cv2 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.cv2 .pills span{background:#3A0F2E;color:#fff;font-weight:800;font-size:13px;padding:7px 12px;border-radius:10px}
+.cv2 .pills span.y{background:#FBC948;color:#3A0F2E}
+.cv2 .cpz{text-align:left;margin-top:14px;background:rgba(58,15,46,.88);border-radius:18px;padding:16px 18px}
+.cv2 .cpz b{color:#FBC948;font-size:44px;line-height:1}
+.cv2 .cpz small{color:#ffe3ea}
+.cv2 .cpz .btn{text-align:center;background:#FBC948;color:#3A0F2E}
+.cv2 .cpz .btn.b2{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.75)}
+.cv2 .cpz .cpay{text-align:center;color:#ffd6e2}
+.cv2 .c-body{margin-top:22px;background:rgba(58,15,46,.82);border-radius:18px;padding:20px 22px}
+.cv2 .c-body p,.cv2 .c-body ul{color:#ffe9ef}
+.cv2 .dest{color:#FBC948;margin-top:0;font-family:Poppins,sans-serif;font-style:italic;font-weight:900;font-size:21px}
+.cv2 h4{color:#FBC948}
+.cv2 ul.partes b{color:#fff}
+@media (max-width:760px){.curso.cv2{padding:16px}.cv2 .c-top{grid-template-columns:1fr;gap:14px}.cv2::before{width:340px;height:340px;right:-140px;top:60px}.cv2 .c-body{padding:16px}}
 .curso .cpay{display:block;font-size:12px;color:#e3f7f4;margin-top:4px}
 .extras{display:grid;gap:18px}
 .combo{margin:0 auto;width:100%}
@@ -401,10 +426,22 @@ footer a{color:#fff}
       <div class="pz"><s>$39.98</s><b>$34.99</b><a class="btn" href="/visor/#precios">Ver combo</a></div>
     </div>
     <span id="curso-wilcom" class="anc"></span>
-    <div class="curso" id="curso">
-      <div>
-        <span class="tg">NUEVO · VIDEO + PRÁCTICA</span>
-        <h3>Curso de bordado digital: EmbroideryStudio e4 (Wilcom)</h3>
+    <div class="curso cv2" id="curso">
+      <div class="c-top">
+        <img class="c-img" src="/disenos/curso-portada.webp" srcset="/disenos/curso-portada-640.webp 640w, /disenos/curso-portada.webp 1280w" sizes="(max-width:760px) 92vw, 560px" width="1280" height="720" loading="lazy" alt="Portada del Curso de bordado digital EmbroideryStudio e4 (Wilcom) de RICCHARY: de imagen a bordado, 20 lecciones con práctica interactiva">
+        <div class="c-head">
+          <span class="tg">NUEVO · VIDEO + PRÁCTICA</span>
+          <h3>Curso de bordado digital: EmbroideryStudio e4 (Wilcom)</h3>
+          <div class="pills"><span>20 lecciones</span><span>Práctica interactiva</span><span class="y">+ Bono: calculadora de taller</span></div>
+      <div class="pz cpz"><b>$24.99</b><small>Pago único</small>
+        <a class="btn" href="https://payhip.com/b/vdNBD" target="_blank" rel="noopener">Comprar ahora</a>
+        <small class="cpay">Tarjeta de débito/crédito o PayPal</small>
+        <a class="btn b2" href="https://wa.me/593988928651?text=Hola%2C%20quiero%20el%20Curso%20de%20bordado%20digital%20EmbroideryStudio%20e4%20%28Wilcom%29%2C%2020%20lecciones%2C%20%2424.99.%20Pago%20por%20transferencia%20o%20DeUna." target="_blank" rel="noopener">Transferencia o DeUna</a>
+        <small class="cpay">Solo Ecuador</small>
+      </div>
+        </div>
+      </div>
+      <div class="c-body">
         <p class="dest">Mira el video y practica en tiempo real</p>
         <p>Ves una lección corta en video y enseguida practicas en pantalla: mueves la densidad, el ángulo o el refuerzo y ves qué le pasa al hilo. Si te equivocas, te equivocas ahí y no en la prenda del cliente.</p>
         <h4>Qué aprenderás</h4>
@@ -413,12 +450,7 @@ footer a{color:#fff}
         <ul><li>20 lecciones en video con voz y subtítulos en español (36 minutos en total)</li><li>20 prácticas en pantalla y preguntas de repaso</li><li>Bono: calculadora de tiempo y costo para tu taller</li><li>Descarga inmediata después del pago; se usa sin internet</li></ul>
         <p class="nec"><b>Necesitas:</b> una computadora con Chrome o Edge. El programa EmbroideryStudio no está incluido.</p>
       </div>
-      <div class="pz"><b>$24.99</b><small>Pago único</small>
-        <a class="btn" href="https://payhip.com/b/vdNBD" target="_blank" rel="noopener">Comprar ahora</a>
-        <small class="cpay">Tarjeta de débito/crédito o PayPal</small>
-        <a class="btn b2" href="https://wa.me/593988928651?text=Hola%2C%20quiero%20el%20Curso%20de%20bordado%20digital%20EmbroideryStudio%20e4%20%28Wilcom%29%2C%2020%20lecciones%2C%20%2424.99.%20Pago%20por%20transferencia%20o%20DeUna." target="_blank" rel="noopener">Transferencia o DeUna</a>
-        <small class="cpay">Solo Ecuador</small>
-      </div>
+    </div>
     </div>
 
     </div>
