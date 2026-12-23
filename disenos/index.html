@@ -183,7 +183,7 @@ background:repeating-conic-gradient(from 0deg at 80% 40%,rgba(255,255,255,.07) 0
 .cv2 .c-top{display:grid;grid-template-columns:1.15fr 1fr;gap:26px;align-items:center}
 .cv2 .c-img{width:100%;height:auto;border-radius:18px;box-shadow:0 14px 34px rgba(80,10,40,.35);display:block}
 .cv2 .tg{background:#fff;color:#C2185B}
-.cv2 h3{font-family:Poppins,sans-serif;font-style:italic;font-weight:900;font-size:clamp(24px,3vw,32px);line-height:1.08;margin-top:10px;color:#fff;text-shadow:0 2px 0 rgba(120,20,50,.25)}
+.cv2 h3{font-family:Poppins,sans-serif;font-style:italic;font-weight:900;font-size:clamp(24px,3vw,32px);line-height:1.08;margin-top:10px;color:#3A0F2E}
 .cv2 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .cv2 .pills span{background:#fff;color:#3A0F2E;font-weight:800;font-size:13px;padding:7px 12px;border-radius:10px}
 .cv2 .pills span.y{background:#FBC948;color:#3A0F2E}
@@ -198,11 +198,16 @@ background:repeating-conic-gradient(from 0deg at 80% 40%,rgba(255,255,255,.07) 0
 .cv2 .dest{color:#E8590C;margin-top:0;font-family:Poppins,sans-serif;font-style:italic;font-weight:900;font-size:21px}
 .cv2 h4{color:#C2185B}
 .cv2 ul.partes b{color:#1d1420}
-.cv2 .demo-btn{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:#fff;color:#C2185B;font-weight:900;font-size:17px;padding:13px 20px;border-radius:14px;text-decoration:none;border:2px solid #fff;box-shadow:0 8px 20px rgba(120,20,50,.28);transition:transform .15s}
+.cv2 .c-left{display:flex;flex-direction:column;gap:10px}
+.cv2 .demo-btn{display:flex;align-items:center;justify-content:center;gap:12px;background:#3A0F2E;color:#fff;font-weight:900;font-size:20px;padding:16px 22px;border-radius:16px;text-decoration:none;box-shadow:0 10px 24px rgba(58,15,46,.35);animation:dpulse 2.2s ease-in-out infinite;transition:transform .15s}
+.cv2 .demo-btn b{color:#FBC948}
+.cv2 .demo-btn .pl{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#FBC948;color:#3A0F2E;font-size:16px;flex:none}
 .cv2 .demo-btn:hover{transform:translateY(-2px)}
-.cv2 .demo-nota{display:block;margin-top:6px;font-size:13px;color:#fff;font-weight:600}
+@keyframes dpulse{0%,100%{box-shadow:0 10px 24px rgba(58,15,46,.35),0 0 0 0 rgba(251,201,72,.7)}50%{box-shadow:0 10px 24px rgba(58,15,46,.35),0 0 0 10px rgba(251,201,72,0)}}
+@media (prefers-reduced-motion:reduce){.cv2 .demo-btn{animation:none}}
+.cv2 .demo-nota{display:block;text-align:center;font-size:13.5px;color:#3A0F2E;font-weight:700;margin-top:-2px}
 .cv2 .afil{font-size:12.5px;color:#6b5560;margin-top:10px}
-@media (max-width:760px){.cv2 .demo-btn{display:flex;justify-content:center}.curso.cv2{padding:16px}.cv2 .c-top{grid-template-columns:1fr;gap:14px}.cv2::before{width:340px;height:340px;right:-140px;top:60px}.cv2 .c-body{padding:16px}}
+@media (max-width:760px){.cv2 .demo-btn{font-size:18px}.curso.cv2{padding:16px}.cv2 .c-top{grid-template-columns:1fr;gap:14px}.cv2::before{width:340px;height:340px;right:-140px;top:60px}.cv2 .c-body{padding:16px}}
 .curso .cpay{display:block;font-size:12px;color:#e3f7f4;margin-top:4px}
 .extras{display:grid;gap:18px}
 .combo{margin:0 auto;width:100%}
@@ -432,13 +437,15 @@ footer a{color:#fff}
     <span id="curso-wilcom" class="anc"></span>
     <div class="curso cv2" id="curso">
       <div class="c-top">
-        <img class="c-img" src="/disenos/curso-portada.webp" srcset="/disenos/curso-portada-640.webp 640w, /disenos/curso-portada.webp 1280w" sizes="(max-width:760px) 92vw, 560px" width="1280" height="720" loading="lazy" alt="Portada del Curso de bordado digital EmbroideryStudio e4 (Wilcom) de RICCHARY: de imagen a bordado, 20 lecciones con práctica interactiva">
+        <div class="c-left">
+          <a class="demo-btn" href="/disenos/demo-curso/"><span class="pl">&#9654;</span><span>Prueba la lección 1 <b>GRATIS</b></span></a>
+          <small class="demo-nota">Sin registro ni descargas. También en el celular.</small>
+          <img class="c-img" src="/disenos/curso-portada.webp" srcset="/disenos/curso-portada-640.webp 640w, /disenos/curso-portada.webp 1280w" sizes="(max-width:760px) 92vw, 560px" width="1280" height="720" loading="lazy" alt="Portada del Curso de bordado digital EmbroideryStudio e4 (Wilcom) de RICCHARY: de imagen a bordado, 20 lecciones con práctica interactiva">
+        </div>
         <div class="c-head">
           <span class="tg">NUEVO · VIDEO + PRÁCTICA</span>
           <h3>Curso de bordado digital: EmbroideryStudio e4 (Wilcom)</h3>
           <div class="pills"><span>20 lecciones</span><span>Práctica interactiva</span><span class="y">+ Bono: calculadora de taller</span></div>
-          <a class="demo-btn" href="/disenos/demo-curso/">&#9654; Prueba la lección 1 gratis</a>
-          <small class="demo-nota">Sin registro ni descargas. También en el celular.</small>
       <div class="pz cpz"><b>$24.99</b><small>Pago único</small>
         <a class="btn" href="https://payhip.com/b/vdNBD" target="_blank" rel="noopener">Comprar ahora</a>
         <small class="cpay">Tarjeta de débito/crédito o PayPal</small>
