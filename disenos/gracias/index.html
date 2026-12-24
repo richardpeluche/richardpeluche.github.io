@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tu compra · RICCHARY</title><meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Poppins:ital,wght@1,800;1,900&display=swap" rel="stylesheet">
+<style>
+:root{--grn:#5EAE7A;--navy:#13203A;--pink:#EC3E7B;--yel:#FBC02D;--mut:#5b6478}
+*{box-sizing:border-box}body{margin:0;font:500 16px/1.55 Inter,system-ui,sans-serif;color:var(--navy);background:#F4F5F9}
+header{background:#fff;border-bottom:1px solid #e6e8ef}header div{max-width:760px;margin:auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between}header img{height:40px}header a{color:var(--navy);font-weight:700;text-decoration:none;font-size:14px}
+.hero{background:var(--navy);color:#fff;padding:34px 18px 70px;text-align:center}.hero h1{font-family:Poppins,sans-serif;font-style:italic;font-weight:900;font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0;text-shadow:3px 3px 0 var(--pink)}.hero p{color:#d6dcea;margin:10px auto 0;max-width:520px}
+main{max-width:760px;margin:-46px auto 40px;padding:0 16px}
+.card{background:#fff;border-radius:20px;padding:22px;box-shadow:0 14px 34px rgba(19,32,58,.12);margin-bottom:16px}
+.card h2{font-family:Poppins,sans-serif;font-style:italic;font-weight:900;font-size:24px;margin:0 0 6px}
+.lbl{font-weight:800;font-size:13px;letter-spacing:.08em;color:var(--pink);text-transform:uppercase}
+.code{display:flex;gap:10px;align-items:center;margin:10px 0 6px;flex-wrap:wrap}
+.code b{flex:1;min-width:200px;font:900 26px/1.2 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;background:#FFF7DD;border:2px dashed var(--yel);border-radius:14px;padding:14px 16px;text-align:center;word-break:break-all}
+.cp{background:var(--navy);color:#fff;border:0;border-radius:12px;padding:14px 18px;font:800 15px Inter,sans-serif;cursor:pointer;min-height:48px}.cp.ok{background:var(--grn)}
+ol{padding-left:22px;margin:12px 0 0}ol li{margin:6px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;border-radius:14px;padding:14px 22px;min-height:50px}
+.b1{background:var(--pink);color:#fff}.b2{background:#25D366;color:#fff}.b3{border:2px solid var(--navy);color:var(--navy)}
+.warn{background:#FFF3CD;border-radius:14px;padding:12px 14px;font-weight:700;font-size:14.5px;margin-top:14px}
+.ok{color:#1d7a46}.muted{color:var(--mut);font-size:14px}
+.spin{width:44px;height:44px;border-radius:50%;border:5px solid #e3e6ee;border-top-color:var(--pink);animation:g 1s linear infinite;margin:10px auto}@keyframes g{to{transform:rotate(360deg)}}
+.c{text-align:center}.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+footer{text-align:center;color:var(--mut);font-size:13.5px;padding:0 16px 30px}
+@media (prefers-reduced-motion:reduce){.spin{animation:none}}
+</style></head><body>
+<header><div><a href="/disenos/"><img src="/img-logo-empresa.webp" alt="RICCHARY Publicidad Textil" width="180" height="46"></a><a href="https://wa.me/593988928651">WhatsApp 098 892 8651</a></div></header>
+<section class="hero"><h1 id="tit">Verificando tu pago…</h1><p id="sub">No cierres esta página, tarda unos segundos.</p></section>
+<main id="m"><div class="card c"><div class="spin" role="status" aria-label="Cargando"></div></div></main>
+<footer>RICCHARY · Quito, Ecuador · <a href="/disenos/">ricchary.com/disenos</a></footer>
+<script>
+(function(){
+var API='https://outmfhjwwghqqqaziwzf.supabase.co/functions/v1/payphone-confirmar';
+var WA='https://wa.me/593988928651?text=';
+var q=new URLSearchParams(location.search),id=q.get('id'),ctx=q.get('clientTransactionId');
+var M=document.getElementById('m'),T=document.getElementById('tit'),S=document.getElementById('sub');
+var origen='/disenos/';try{origen=localStorage.getItem('rch_pp_origen')||origen}catch(_){}
+var PAY={pack:'https://payhip.com/b/TIwdl',combo:'https://payhip.com/b/TIwdl',prueba:'https://payhip.com/b/TIwdl',curso:'https://payhip.com/b/vdNBD'};
+var NOM={pack:'Pack +78.000 diseños',curso:'Curso de bordado digital EmbroideryStudio e4',visor:'Visor RICCHARY Pro',combo:'Combo Pack + Visor Pro',upgrade:'Upgrade a Visor Pro',prueba:'Prueba de pago'};
+function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function money(c){return '$'+(c/100).toFixed(2)}
+function codeBox(v){return '<div class="code"><b>'+esc(v)+'</b><button class="cp" type="button" data-c="'+esc(v)+'">Copiar</button></div>'}
+function reintentar(){return '<div class="row"><a class="btn b1" href="'+esc(origen)+'">Volver a intentar</a><a class="btn b2" href="'+WA+encodeURIComponent('Hola, tuve un problema al pagar con tarjeta en ricchary.com.')+'">Escríbenos por WhatsApp</a></div>'}
+function cancelado(){T.textContent='Pago no completado';S.textContent='No se hizo ningún cobro.';
+ M.innerHTML='<div class="card c"><h2>No se completó el pago</h2><p>Puede pasar si se cerró la ventana o la tarjeta fue rechazada. Puedes intentar otra vez o pagar por transferencia o DeUna.</p>'+reintentar()+'</div>'}
+function cupon(v){var u=PAY[v.producto];return '<div class="card"><span class="lbl">'+(v.producto==='curso'?'Tu curso':'Tu pack de diseños')+'</span><h2>Tu cupón de descarga</h2>'+codeBox(v.cupon)+
+ '<ol><li>Entra a <a href="'+u+'" target="_blank" rel="noopener"><b>'+u.replace('https://','')+'</b></a></li><li>Toca <b>Comprar</b>.</li><li>Pon el cupón <b>'+esc(v.cupon)+'</b> y aplícalo.</li><li>El total queda en <b>$0</b>.</li><li>Escribe tu correo y confirma.</li><li>Te llega el enlace de <b>descarga</b> a tu correo.</li></ol>'+
+ '<div class="row"><a class="btn b1" href="'+u+'" target="_blank" rel="noopener">Ir a descargar</a></div><p class="muted c">El cupón sirve una sola vez.</p></div>'}
+function visor(v){return '<div class="card"><span class="lbl">Visor RICCHARY Pro</span><h2>Tu código de activación</h2>'+codeBox(v.codigo_visor)+
+ '<ol><li>Descarga el Visor desde <a href="/visor/"><b>ricchary.com/visor</b></a> (si aún no lo tienes).</li><li>Ábrelo y toca <b>Activar Pro</b>.</li><li>Pega el código <b>'+esc(v.codigo_visor)+'</b>.</li><li>Listo: el Pro queda activo para siempre en esa PC.</li></ol><p class="muted">Necesitas internet solo para activar. El código funciona en 1 PC.</p></div>'}
+function mostrar(v){
+ if(v.estado==='rechazada'){T.textContent='Pago rechazado';S.textContent='No se hizo ningún cobro.';M.innerHTML='<div class="card c"><h2>Tu pago no fue aprobado</h2><p>Revisa los datos de tu tarjeta o prueba con otra. También puedes pagar por transferencia o DeUna.</p>'+reintentar()+'</div>';return}
+ if(v.estado==='entregada'||v.estado==='pagada_sin_entregar'){
+  T.textContent='¡Gracias por tu compra!';S.textContent=(NOM[v.producto]||'')+(v.total?' · '+money(v.total)+' (IVA incluido)':'');
+  var h='';if(v.cupon)h+=cupon(v);if(v.codigo_visor)h+=visor(v);
+  if(v.estado==='pagada_sin_entregar')h+='<div class="card c"><h2>Tu pago está aprobado</h2><p>Estamos terminando de preparar tu entrega. <b>Te contactamos por WhatsApp 098 892 8651 en minutos.</b></p><div class="row"><a class="btn b2" href="'+WA+encodeURIComponent('Hola, pagué con tarjeta ('+(NOM[v.producto]||'')+'). Mi número de compra es '+ctx+'.')+'">Escribir ahora por WhatsApp</a></div><p class="muted">Número de compra: <b>'+esc(ctx)+'</b></p></div>';
+  h+='<div class="warn">Guarda una captura de esta pantalla. Ahí están tus códigos.</div>';
+  M.innerHTML=h;return}
+ // pendiente / error / revisión
+ T.textContent='Estamos verificando tu pago';S.textContent='Si ya se cobró, no te preocupes: te ayudamos.';
+ M.innerHTML='<div class="card c"><p>No pudimos confirmar tu pago todavía.</p><p class="muted">Número de compra: <b>'+esc(ctx)+'</b></p><div class="row"><a class="btn b3" href="">Revisar de nuevo</a><a class="btn b2" href="'+WA+encodeURIComponent('Hola, pagué con tarjeta en ricchary.com y no me aparece mi compra. Número: '+ctx)+'">Escríbenos por WhatsApp</a></div></div>'}
+document.addEventListener('click',function(e){var b=e.target.closest('.cp');if(!b)return;var t=b.dataset.c;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='¡Copiado!';b.classList.add('ok')},function(){var r=document.createRange();r.selectNodeContents(b.previousSibling);var s=getSelection();s.removeAllRanges();s.addRange(r)})});
+if(q.get('cancelado')||!id||!ctx){cancelado();return}
+var intentos=0;
+(function pedir(){fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:Number(id),clientTransactionId:ctx})})
+ .then(function(r){return r.json()}).then(function(v){
+   if((v.estado==='pendiente'||v.estado==='error_confirmacion'||v.estado==='pagada')&&intentos++<4){setTimeout(pedir,2500);return}
+   mostrar(v)}).catch(function(){if(intentos++<4)setTimeout(pedir,2500);else mostrar({estado:'error'})})})();
+})();
+</script></body></html>
