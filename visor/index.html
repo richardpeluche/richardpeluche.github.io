@@ -157,6 +157,8 @@ footer a{color:#fff}
 .upg b{display:block;color:#2a1f00;font-size:17px}
 .upg .go{margin-left:auto;font-weight:900;color:var(--navy);white-space:nowrap}
 @media(max-width:700px){.prices{grid-template-columns:1fr}.cmp .r>div{padding:11px 8px;font-size:14px}}
+.btn-pp{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:12px;background:#1B2B4B;color:#fff;border:0;border-radius:14px;padding:14px 16px;font:800 16px/1.2 Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 20px rgba(19,32,58,.28)}.btn-pp svg{width:22px;height:22px;flex:none}.btn-pp:hover{filter:brightness(1.15)}.pp-hint{font-size:12.5px;text-align:center;margin-top:6px}.pp-hint .ppt{font-weight:900}.pp-msg{margin-top:8px;font-size:13.5px;font-weight:700;color:#B3261E;text-align:center}
+.upg-pp{max-width:560px;margin:10px auto 0}
 </style>
 </head>
 <body>
@@ -222,6 +224,8 @@ footer a{color:#fff}
         <div class="n">Licencia de por vida para 1 PC</div>
         <ul><li>Todas las funciones Pro</li><li>Actualizaciones incluidas</li><li>Código de activación personal</li></ul>
         <a class="btn btn-card" href="https://wa.me/593988928651?text=Hola%2C%20quiero%20el%20Visor%20RICCHARY%20Pro%20%28%2424.99%29.%20%C2%BFMe%20env%C3%ADas%20los%20datos%20para%20pagar%3F" target="_blank" rel="noopener">Comprar Visor Pro</a>
+        <button type="button" class="btn-pp" data-pp="visor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></svg>Pagar con tarjeta de débito o crédito</button>
+        <div class="hint pp-hint">$24.99 + IVA = <span class="ppt">$28.74</span> · Pago seguro con Payphone · Entrega inmediata</div>
         <span class="alt2">Transferencia o DeUna · Te atendemos por WhatsApp</span>
       </div>
       <div class="pc dest">
@@ -231,10 +235,14 @@ footer a{color:#fff}
         <div class="n">+78.000 diseños + Visor Pro</div>
         <ul><li>Pack completo de diseños de bordado</li><li>Visor Pro de por vida para 1 PC</li><li>Todo listo para bordar desde el primer día</li></ul>
         <a class="btn btn-card" href="https://wa.me/593988928651?text=Hola%2C%20quiero%20el%20combo%20Pack%20de%20dise%C3%B1os%20%2B%20Visor%20Pro%20%28%2434.99%29.%20%C2%BFMe%20env%C3%ADas%20los%20datos%20para%20pagar%3F" target="_blank" rel="noopener">Comprar combo</a>
+        <button type="button" class="btn-pp" data-pp="combo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></svg>Pagar con tarjeta de débito o crédito</button>
+        <div class="hint pp-hint">$34.99 + IVA = <span class="ppt">$40.24</span> · Pago seguro con Payphone · Entrega inmediata</div>
         <span class="alt2">Transferencia o DeUna · Te atendemos por WhatsApp</span>
       </div>
     </div>
     <a class="upg" href="https://wa.me/593988928651?text=Hola%2C%20ya%20compr%C3%A9%20el%20pack%20de%20dise%C3%B1os%20y%20quiero%20pasarme%20al%20Visor%20Pro%20%28%2419.99%29." target="_blank" rel="noopener"><span><b>¿Ya compraste el pack de diseños?</b>Pásate a Visor Pro por solo $19.99</span><span class="go">Quiero el upgrade →</span></a>
+    <div class="upg-pp"><button type="button" class="btn-pp" data-pp="upgrade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></svg>Pagar con tarjeta de débito o crédito</button>
+        <div class="hint pp-hint">$19.99 + IVA = <span class="ppt">$22.99</span> · Pago seguro con Payphone · Entrega inmediata</div></div>
   </div>
 </section>
 
@@ -273,5 +281,6 @@ footer a{color:#fff}
   <p>RICCHARY Publicidad Textil · Más de 20 años de experiencia en bordado · Quito, Ecuador</p>
   <p style="margin-top:6px"><a href="https://wa.me/593988928651">WhatsApp 098 892 8651</a> · <a href="mailto:riccharyinfo@gmail.com">riccharyinfo@gmail.com</a> · <a href="https://ricchary.com/disenos/">Pack de diseños</a></p>
 </footer>
+<script src="/disenos/pp.js" defer></script>
 </body>
 </html>

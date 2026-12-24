@@ -259,6 +259,8 @@ footer a{color:#fff}
 }
 @media(max-width:430px){.pains,.inc{grid-template-columns:1fr}.cats{grid-template-columns:1fr 1fr;gap:10px}.cat b{font-size:14.5px}.trust div{font-size:13px;padding:7px 10px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+.btn-pp{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:12px;background:#1B2B4B;color:#fff;border:0;border-radius:14px;padding:14px 16px;font:800 16px/1.2 Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 20px rgba(19,32,58,.28)}.btn-pp svg{width:22px;height:22px;flex:none}.btn-pp:hover{filter:brightness(1.15)}.pp-hint{font-size:12.5px;text-align:center;margin-top:6px}.pp-hint .ppt{font-weight:900}.pp-msg{margin-top:8px;font-size:13.5px;font-weight:700;color:#B3261E;text-align:center}
+.curso .btn-pp{margin-top:10px;font-size:15px}.pz .pp-hint{color:#c9d1e3}.pz .btn-pp{background:#fff;color:#13203A}.curso .pp-hint{color:#5b4650}.combo .pz .btn-pp,.pz .btn-pp{font-size:14px;padding:11px 12px}
 </style>
 </head>
 <body>
@@ -279,6 +281,8 @@ footer a{color:#fff}
         <div class="row"><div class="now"><small>$</small>14.99</div><div class="pu">pago único · 5 GB</div></div>
         <a class="btn btn-buy" id="btnCard" href="#" rel="noopener">Comprar ahora</a>
         <div class="hint">Tarjeta de débito/crédito o PayPal · Descarga inmediata</div>
+        <button type="button" class="btn-pp" data-pp="pack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></svg>Pagar con tarjeta de débito o crédito</button>
+        <div class="hint pp-hint">$14.99 + IVA = <span class="ppt">$17.24</span> · Pago seguro con Payphone · Entrega inmediata</div>
         <button class="btn btn-tr" id="btnTr" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg>Pagar por transferencia o DeUna</button>
         <div class="hint"><b>Solo Ecuador</b> · Te atendemos por WhatsApp y recibes tu código de descarga</div>
       </div>
@@ -434,7 +438,8 @@ footer a{color:#fff}
         <h3>Combo Pack + Visor Pro</h3>
         <p>Los +78.000 diseños y el visor que los filtra por bastidor, los convierte al formato de tu máquina (DST, PES, JEF, XXX, VIP…) y los pasa a tu USB.</p>
       </div>
-      <div class="pz"><s>$39.98</s><b>$34.99</b><a class="btn" href="/visor/#precios">Ver combo</a></div>
+      <div class="pz"><s>$39.98</s><b>$34.99</b><a class="btn" href="/visor/#precios">Ver combo</a><button type="button" class="btn-pp" data-pp="combo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></svg>Pagar con tarjeta de débito o crédito</button>
+        <div class="hint pp-hint">$34.99 + IVA = <span class="ppt">$40.24</span> · Pago seguro con Payphone · Entrega inmediata</div></div>
     </div>
     <span id="curso-wilcom" class="anc"></span>
     <div class="curso cv2" id="curso">
@@ -452,6 +457,8 @@ footer a{color:#fff}
       <div class="pz cpz"><b>$24.99</b><small>Pago único</small>
         <a class="btn" href="https://payhip.com/b/vdNBD" target="_blank" rel="noopener">Comprar ahora</a>
         <small class="cpay">Tarjeta de débito/crédito o PayPal</small>
+        <button type="button" class="btn-pp" data-pp="curso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></svg>Pagar con tarjeta de débito o crédito</button>
+        <div class="hint pp-hint">$24.99 + IVA = <span class="ppt">$28.74</span> · Pago seguro con Payphone · Entrega inmediata</div>
         <a class="btn b2" href="https://wa.me/593988928651?text=Hola%2C%20quiero%20el%20Curso%20de%20bordado%20digital%20EmbroideryStudio%20e4%20%28Wilcom%29%2C%2020%20lecciones%2C%20%2424.99.%20Pago%20por%20transferencia%20o%20DeUna." target="_blank" rel="noopener">Transferencia o DeUna</a>
         <small class="cpay">Solo Ecuador</small>
       </div>
@@ -580,5 +587,6 @@ var TESTIMONIOS = [];
   document.getElementById('btnTr').addEventListener('click',marca);
 })();
 </script>
+<script src="/disenos/pp.js" defer></script>
 </body>
 </html>
