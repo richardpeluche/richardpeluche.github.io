@@ -23,7 +23,11 @@ ol{padding-left:22px;margin:12px 0 0}ol li{margin:6px 0}
 .c{text-align:center}.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
 footer{text-align:center;color:var(--mut);font-size:13.5px;padding:0 16px 30px}
 @media (prefers-reduced-motion:reduce){.spin{animation:none}}
-</style></head><body>
+</style><!-- Meta Pixel -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2955024401549892');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2955024401549892&ev=PageView&noscript=1" alt=""></noscript>
+<!-- /Meta Pixel -->
+</head><body>
 <header><div><a href="/disenos/"><img src="/img-logo-empresa.webp" alt="RICCHARY Publicidad Textil" width="180" height="46"></a><a href="https://wa.me/593988928651">WhatsApp 098 892 8651</a></div></header>
 <section class="hero"><h1 id="tit">Verificando tu pago…</h1><p id="sub">No cierres esta página, tarda unos segundos.</p></section>
 <main id="m"><div class="card c"><div class="spin" role="status" aria-label="Cargando"></div></div></main>
@@ -51,6 +55,7 @@ function visor(v){return '<div class="card"><span class="lbl">Visor RICCHARY Pro
 function mostrar(v){
  if(v.estado==='rechazada'){T.textContent='Pago rechazado';S.textContent='No se hizo ningún cobro.';M.innerHTML='<div class="card c"><h2>Tu pago no fue aprobado</h2><p>Revisa los datos de tu tarjeta o prueba con otra. También puedes pagar por transferencia o DeUna.</p>'+reintentar()+'</div>';return}
  if(v.estado==='entregada'||v.estado==='pagada_sin_entregar'){
+  try{if(window.fbq&&!localStorage.getItem('rch_px_'+ctx)){fbq('track','Purchase',{value:(v.total||0)/100,currency:'USD',content_ids:[v.producto],content_type:'product'},{eventID:ctx});localStorage.setItem('rch_px_'+ctx,'1')}}catch(_){}
   T.textContent='¡Gracias por tu compra!';S.textContent=(NOM[v.producto]||'')+(v.total?' · '+money(v.total)+' (IVA incluido)':'');
   var h='';if(v.cupon)h+=cupon(v);if(v.codigo_visor)h+=visor(v);
   if(v.estado==='pagada_sin_entregar')h+='<div class="card c"><h2>Tu pago está aprobado</h2><p>Estamos terminando de preparar tu entrega. <b>Te contactamos por WhatsApp 098 892 8651 en minutos.</b></p><div class="row"><a class="btn b2" href="'+WA+encodeURIComponent('Hola, pagué con tarjeta ('+(NOM[v.producto]||'')+'). Mi número de compra es '+ctx+'.')+'">Escribir ahora por WhatsApp</a></div><p class="muted">Número de compra: <b>'+esc(ctx)+'</b></p></div>';
