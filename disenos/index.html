@@ -246,7 +246,7 @@ footer a{color:#fff}
 @media(max-width:900px){.pains,.cats,.inc{grid-template-columns:1fr 1fr}.pages{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){
  .hero .wrap,.kit .wrap,.quien{grid-template-columns:1fr}
- .hero-img{order:-1;aspect-ratio:1/1;max-height:360px} .hero-img img{object-position:center 30%}
+ .hero-img{aspect-ratio:4/3;max-height:300px} .hero-img img{object-position:center 30%}
  .price-card{max-width:none}
  .steps,.pays,.vs{grid-template-columns:1fr}
  .combo,.curso{grid-template-columns:1fr} .curso ul.cols{columns:1}
@@ -261,13 +261,19 @@ footer a{color:#fff}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 .btn-pp{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:12px;background:#1B2B4B;color:#fff;border:0;border-radius:14px;padding:14px 16px;font:800 16px/1.2 Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 20px rgba(19,32,58,.28)}.btn-pp svg{width:22px;height:22px;flex:none}.btn-pp:hover{filter:brightness(1.15)}.pp-hint{font-size:12.5px;text-align:center;margin-top:6px}.pp-hint .ppt{font-weight:900}.pp-msg{margin-top:8px;font-size:13.5px;font-weight:700;color:#B3261E;text-align:center}
 .curso .btn-pp{margin-top:10px;font-size:15px}.pz .pp-hint{color:#c9d1e3}.pz .btn-pp{background:#fff;color:#13203A}.curso .pp-hint{color:#5b4650}.combo .pz .btn-pp,.pz .btn-pp{font-size:14px;padding:11px 12px}
+#pagar{scroll-margin-top:72px}
+.price-card .btn-buy svg{width:24px;height:24px}
+.seguro{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:8px}.seguro span{font-size:11.5px;font-weight:800;color:#3d4660;border:1px solid var(--line);border-radius:6px;padding:3px 8px;background:#f6f7fb}
+.dudas{display:block;text-align:center;margin-top:14px;font-size:14.5px;color:var(--navy);text-decoration:none}.dudas b{color:var(--pink);text-decoration:underline}
+.alt-pay{display:block;text-align:center;margin-top:10px;font-size:13px;color:#6b7280;text-decoration:underline}
+.cv2 .cpz .alt-pay{color:#6b5560}.cv2 .cpz .btn svg{width:22px;height:22px}.cv2 .cpz button.btn{width:100%;display:flex}
 </style>
 </head>
 <body>
 
 <header class="nav"><div class="wrap">
   <a href="https://ricchary.com/" aria-label="RICCHARY inicio"><img src="/img-logo-empresa.webp" alt="RICCHARY Publicidad Textil" width="180" height="46"></a>
-  <a class="cta" href="#comprar">Comprar $14.99</a>
+  <a class="cta" href="#pagar">Comprar $14.99</a>
 </div></header>
 
 <!-- 1. HERO -->
@@ -277,14 +283,15 @@ footer a{color:#fff}
       <h1 class="T"><em>+78.000</em>diseños de bordado listos para bordar</h1>
       <p class="sub"><b>EMB editables en Wilcom</b> + DST, PES, JEF, HUS, XXX, VIP, PCS, EXP, SHV</p>
       <div class="trust"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Entrega inmediata</div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12 12 20l-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>Pago único</div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Pago seguro</div></div>
-      <div class="price-card">
+      <div class="price-card" id="pagar">
         <div class="row"><div class="now"><small>$</small>14.99</div><div class="pu">pago único · 5 GB</div></div>
-        <a class="btn btn-buy" id="btnCard" href="#" rel="noopener">Comprar ahora</a>
-        <div class="hint">Tarjeta de débito/crédito o PayPal · Descarga inmediata</div>
-        <button type="button" class="btn-pp" data-pp="pack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></svg>Pagar con tarjeta de débito o crédito</button>
-        <div class="hint pp-hint">$14.99 + IVA = <span class="ppt">$17.24</span> · Pago seguro con Payphone · Entrega inmediata</div>
+        <button type="button" class="btn btn-buy" data-pp="pack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></svg>Pagar con tarjeta</button>
+        <div class="hint">Débito o crédito · <b>IVA incluido</b> · Entrega inmediata</div>
+        <div class="seguro"><span>VISA</span><span>Mastercard</span><span>&#128274; Pago seguro</span></div>
         <button class="btn btn-tr" id="btnTr" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg>Pagar por transferencia o DeUna</button>
         <div class="hint"><b>Solo Ecuador</b> · Te atendemos por WhatsApp y recibes tu código de descarga</div>
+        <a class="dudas" href="#prueba">¿Dudas? <b>Prueba el kit gratis primero</b> &rarr;</a>
+        <a class="alt-pay" id="btnCard" href="#" rel="noopener">¿Fuera de Ecuador? Paga con PayPal</a>
       </div>
     </div>
     <div class="hero-img"><img src="/disenos/hero-taller.webp" alt="Bordados reales de RICCHARY: escudo de promoción en Wilcom y chaquetas bordadas" width="900" height="1200" fetchpriority="high"></div>
@@ -303,7 +310,7 @@ footer a{color:#fff}
       <div class="pain"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13l6 4M15 13l-6 4"/></svg></i><b>Archivos que tu máquina no abre</b><span>Te llega el diseño en un formato que tu máquina no lee.</span></div>
     </div>
     <div class="answer">Con el pack lo tienes todo listo, ordenado y en tu formato.</div>
-    <div class="cta-row"><a class="btn btn-buy" href="#comprar">Comprar $14.99</a></div>
+    <div class="cta-row"><a class="btn btn-buy" href="#pagar">Comprar $14.99</a></div>
   </div>
 </section>
 
@@ -321,7 +328,7 @@ footer a{color:#fff}
     </div>
     <div class="mues-row"><a class="btn btn-navy" href="/disenos/muestrario-ricchary.pdf?v=2" target="_blank" rel="noopener">Ver muestrario completo (PDF)</a></div>
     <p class="mnote">31 páginas · 8 MB · Es solo una muestra al azar de los +78.000 diseños</p>
-    <div class="cta-row"><a class="btn btn-buy" href="#comprar">Comprar $14.99</a></div>
+    <div class="cta-row"><a class="btn btn-buy" href="#pagar">Comprar $14.99</a></div>
   </div>
 </section>
 
@@ -336,7 +343,7 @@ footer a{color:#fff}
       <div><b>Compatible con tu máquina</b><span>Tajima, Brother, Janome, Singer, Husqvarna, Pfaff, Melco y más</span><em>INCLUIDO</em></div>
     </div>
     <p class="total">Valor referencial <s>$30</s> · Ahora <b>$14.99</b></p>
-    <div class="cta-row"><a class="btn btn-buy" href="#comprar">Comprar $14.99</a></div>
+    <div class="cta-row"><a class="btn btn-buy" href="#pagar">Comprar $14.99</a></div>
   </div>
 </section>
 
@@ -348,7 +355,7 @@ footer a{color:#fff}
       <div class="no"><h3>Sin el pack</h3><ul><li>Pagas cada ponchado por separado</li><li>Esperas días por un archivo</li><li>Pierdes pedidos por no tener el diseño</li><li>Buscas en internet archivos que no sirven</li><li>Peleas con formatos que tu máquina no lee</li></ul></div>
       <div class="si"><h3>Con el pack</h3><ul><li>+78.000 diseños por un solo pago</li><li>Respondes al cliente el mismo día</li><li>Aceptas más pedidos con lo que ya tienes</li><li>Archivos probados en taller, listos para bordar</li><li>10 formatos para casi cualquier máquina</li></ul></div>
     </div>
-    <div class="cta-row"><a class="btn btn-buy" href="#comprar">Comprar $14.99</a></div>
+    <div class="cta-row"><a class="btn btn-buy" href="#pagar">Comprar $14.99</a></div>
   </div>
 </section>
 
@@ -376,7 +383,7 @@ footer a{color:#fff}
         <li>Te enviamos tu código personal de descarga y bajas el pack al instante.</li>
       </ol></div>
     </div>
-    <div class="cta-row"><a class="btn btn-buy" href="#comprar">Comprar $14.99</a></div>
+    <div class="cta-row"><a class="btn btn-buy" href="#pagar">Comprar $14.99</a></div>
   </div>
 </section>
 
@@ -396,7 +403,6 @@ footer a{color:#fff}
       <b>GRATIS</b>
       <span>Kit de prueba · Windows 10 / 11</span>
       <a class="btn" href="/disenos/KIT_PRUEBA_RICCHARY.zip" download>Descargar kit de prueba</a>
-      <small>Si Windows muestra un aviso, toca "Más información" y "Ejecutar de todas formas".</small>
     </div>
   </div>
 </section>
@@ -425,7 +431,7 @@ footer a{color:#fff}
       <img src="/img-prod-gorra-gabardina.webp" alt="Gorra gabardina bordada por RICCHARY" loading="lazy">
     </div>
   </div>
-  <div class="cta-row"><a class="btn btn-buy" href="#comprar">Comprar $14.99</a></div>
+  <div class="cta-row"><a class="btn btn-buy" href="#pagar">Comprar $14.99</a></div>
 </section>
 
 <!-- 9. EXTRAS -->
@@ -439,7 +445,7 @@ footer a{color:#fff}
         <p>Los +78.000 diseños y el visor que los filtra por bastidor, los convierte al formato de tu máquina (DST, PES, JEF, XXX, VIP…) y los pasa a tu USB.</p>
       </div>
       <div class="pz"><s>$39.98</s><b>$34.99</b><a class="btn" href="/visor/#precios">Ver combo</a><button type="button" class="btn-pp" data-pp="combo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></svg>Pagar con tarjeta de débito o crédito</button>
-        <div class="hint pp-hint">$34.99 + IVA = <span class="ppt">$40.24</span> · Pago seguro con Payphone · Entrega inmediata</div></div>
+        <div class="hint pp-hint">IVA incluido · Pago seguro con Payphone · Entrega inmediata</div></div>
     </div>
     <span id="curso-wilcom" class="anc"></span>
     <div class="curso cv2" id="curso">
@@ -455,12 +461,11 @@ footer a{color:#fff}
           <h3>Curso de bordado digital: EmbroideryStudio e4 (Wilcom)</h3>
           <div class="pills"><span>20 lecciones</span><span>Práctica interactiva</span><span class="y">+ Bono: calculadora de taller</span></div>
       <div class="pz cpz"><b>$24.99</b><small>Pago único</small>
-        <a class="btn" href="https://payhip.com/b/vdNBD" target="_blank" rel="noopener">Comprar ahora</a>
-        <small class="cpay">Tarjeta de débito/crédito o PayPal</small>
-        <button type="button" class="btn-pp" data-pp="curso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></svg>Pagar con tarjeta de débito o crédito</button>
-        <div class="hint pp-hint">$24.99 + IVA = <span class="ppt">$28.74</span> · Pago seguro con Payphone · Entrega inmediata</div>
+        <button type="button" class="btn" data-pp="curso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></svg>Pagar con tarjeta</button>
+        <small class="cpay">Débito o crédito · <strong>IVA incluido</strong> · Entrega inmediata</small>
         <a class="btn b2" href="https://wa.me/593988928651?text=Hola%2C%20quiero%20el%20Curso%20de%20bordado%20digital%20EmbroideryStudio%20e4%20%28Wilcom%29%2C%2020%20lecciones%2C%20%2424.99.%20Pago%20por%20transferencia%20o%20DeUna." target="_blank" rel="noopener">Transferencia o DeUna</a>
         <small class="cpay">Solo Ecuador</small>
+        <a class="alt-pay" href="https://payhip.com/b/vdNBD" target="_blank" rel="noopener">¿Fuera de Ecuador? Paga con PayPal</a>
       </div>
         </div>
       </div>
@@ -501,7 +506,7 @@ footer a{color:#fff}
 <section class="final">
   <h2 class="T">Llévate los <em>+78.000</em> diseños por $14.99</h2>
   <div class="btns">
-    <a class="btn btn-buy" href="#comprar">Comprar $14.99</a>
+    <a class="btn btn-buy" href="#pagar">Comprar $14.99</a>
     <a class="btn btn-wa" href="https://wa.me/593988928651?text=Hola%2C%20tengo%20una%20consulta%20sobre%20el%20pack%20de%20dise%C3%B1os%20de%20bordado." target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
   </div>
 </section>
@@ -517,7 +522,7 @@ footer a{color:#fff}
   <p style="margin-top:6px"><a href="https://wa.me/593988928651">WhatsApp +593 98 892 8651</a> · <a href="mailto:riccharyinfo@gmail.com">riccharyinfo@gmail.com</a> · <a href="https://ricchary.com/catalogo/">Catálogo</a> · <a href="https://ricchary.com/visor/">Visor Pro</a></p>
 </footer>
 
-<div class="mbar"><b>$14.99<small>Pago único · descarga inmediata</small></b><a href="#comprar">Comprar</a></div>
+<div class="mbar"><b>$14.99<small>Pago único · descarga inmediata</small></b><a href="#pagar">Comprar</a></div>
 
 <div class="modal" id="modalTr" role="dialog" aria-modal="true" aria-labelledby="trT">
   <div class="box">
@@ -585,6 +590,7 @@ var TESTIMONIOS = [];
   /* no mostrar si ya compró o va a comprar */
   [card].forEach(function(b){b.addEventListener('click',marca)});
   document.getElementById('btnTr').addEventListener('click',marca);
+  document.querySelectorAll('[data-pp]').forEach(function(b){b.addEventListener('click',marca)});
 })();
 </script>
 <script src="/disenos/pp.js" defer></script>
