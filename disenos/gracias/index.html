@@ -65,7 +65,7 @@ function mostrar(v){
  T.textContent='Estamos verificando tu pago';S.textContent='Si ya se cobró, no te preocupes: te ayudamos.';
  M.innerHTML='<div class="card c"><p>No pudimos confirmar tu pago todavía.</p><p class="muted">Número de compra: <b>'+esc(ctx)+'</b></p><div class="row"><a class="btn b3" href="">Revisar de nuevo</a><a class="btn b2" href="'+WA+encodeURIComponent('Hola, pagué con tarjeta en ricchary.com y no me aparece mi compra. Número: '+ctx)+'">Escríbenos por WhatsApp</a></div></div>'}
 document.addEventListener('click',function(e){var b=e.target.closest('.cp');if(!b)return;var t=b.dataset.c;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='¡Copiado!';b.classList.add('ok')},function(){var r=document.createRange();r.selectNodeContents(b.previousSibling);var s=getSelection();s.removeAllRanges();s.addRange(r)})});
-if(q.get('cancelado')||!id||!ctx){cancelado();return}
+if(q.get('cancelado')||!id||!ctx){if(q.get('cancelado')&&ctx){try{fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({cancelado:1,clientTransactionId:ctx}),keepalive:true})}catch(_){}}cancelado();return}
 var intentos=0;
 (function pedir(){fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:Number(id),clientTransactionId:ctx})})
  .then(function(r){return r.json()}).then(function(v){
